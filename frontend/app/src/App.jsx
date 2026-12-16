@@ -3,6 +3,7 @@ import HomePage from './pages/HomePage.jsx'
 import CategoriesPage from './pages/CategoriesPage.jsx'
 import ProductsPage from './pages/ProductsPage.jsx'
 import ProductDetailsPage from './pages/ProductDetailsPage.jsx'
+import TasksPage from './pages/TasksPage.jsx'
 import SortingPage from './pages/SortingPage.jsx'
 import SearchPage from './pages/SearchPage.jsx'
 import ComplexityPage from './pages/ComplexityPage.jsx'
@@ -16,6 +17,7 @@ function App() {
         <span className="logo">DAW</span>
         <nav>
           <NavLink to="/" end>Acasa</NavLink>
+          <NavLink to="/task-uri">Task-uri</NavLink>
           <NavLink to="/categorii">Categorii</NavLink>
           <NavLink to="/produse">Produse</NavLink>
           {/* Proiectarea algoritmilor */}
@@ -29,6 +31,7 @@ function App() {
         {/* Fiecare adresa (URL) afiseaza o alta pagina */}
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/task-uri" element={<TasksPage />} />
           <Route path="/categorii" element={<CategoriesPage />} />
           <Route path="/produse" element={<ProductsPage />} />
           <Route path="/produse/:id" element={<ProductDetailsPage />} />
